@@ -1,0 +1,6 @@
+{
+  "name": "AppForge Studio",
+  "description": "Sketchware-style cross-platform visual & HTML app builder for Android (.apk), iPhone (.ipa), and Windows (.exe) with live preview runner and permission configurator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

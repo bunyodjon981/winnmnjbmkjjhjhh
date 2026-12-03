@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">AppForge Studio</string>
+    <string name="home_subtitle">Sketchware uslubidagi kross-platforma ilova konstruktori</string>
+    <string name="projects_title">Loyihalarim</string>
+    <string name="new_project">Yangi loyiha</string>
+    <string name="start_building">Boshlash</string>
+    <string name="download_app">Ilovani yuklab olish</string>
+    <string name="run_app">Run</string>
+    <string name="save_code">Saqlash</string>
+    <string name="permissions_title">Ruxsatlar</string>
+    <string name="visual_design_tab">Vizual Dizayn</string>
+    <string name="html_code_tab">HTML Kod</string>
+</resources>
